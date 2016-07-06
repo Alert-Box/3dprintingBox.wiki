@@ -12,10 +12,11 @@ Before starting, let's review what we need to make this item.
 
 # Print instructions
 ## First layer : front face
-The first step is to print the front panel. It is the part that holds the LCD, and also the front LED/buttons. It should be printed out of any rigid plastic that you like. By rigid, i mean something solid enough to screw in the holes meant for this. So anything but rubbery materials like ninjaflex will do. For the easiest print, go with PLA. If you intend to leave the box in your car, with sun, chose a more heat-resistant plastic such as ABS, or even better, tech-G.
+The first step is to print [the front panel](https://github.com/Alert-Box/3dprintingBox/blob/master/faceBox.stl). It is the part that holds the LCD, and also the front LED/buttons. It should be printed out of any rigid plastic that you like. By rigid, i mean something solid enough to screw in the holes meant for this. So anything but rubbery materials like ninjaflex will do. For the easiest print, go with PLA. If you intend to leave the box in your car, with sun, chose a more heat-resistant plastic such as ABS, or even better, tech-G.
 Chose any infill you like, but it shouldn't change much, since the walls are thin. I would recommand against 0% infill, since it will make the screw slots more fragile. Again, high infill won't increase the print time much, since this is mostly flat parts.
 
 ### The LED diffusers
+Now, we'll be printing [the LED diffusers](https://github.com/Alert-Box/3dprintingBox/blob/master/frontLedDiffuserButton.stl) that also serves as push-buttons.
 Here, we'll be printing out of a clear enough plastic. Natural PLA is great in this case, but if you need heat resistance, go for nylons, tech-g, alloy910, etc.
 This part is small, and we need 3 of those. Here, i would recommand full infill (100%) and the best quality. The full infill is to obtain an even diffusion in the part, and the high quality print is because those parts will show in the front.
 
@@ -26,9 +27,11 @@ Here, this part goes at the back of the diffusers, to hold the LEDs. As long as 
 Again, this part is purely functional, and is not seen from the outside. Print as you wish.
 
 ## Second Layer : the main electronics plate
-This layer has similar constraints as the first one. However, only the walls will be seen from the outside. So top and bottom print quality doesn't matter much. Most of the print will be on the inside of the box, holding the electronics board.
+Now it's time to print [the second layer of the box](https://github.com/Alert-Box/3dprintingBox/blob/master/faceBox_layer2.stl), that will house the Arduino.
+This layer has similar constraints as the first one. However, only the walls will be seen from the outside. So top and bottom print quality doesn't matter much. Most of the print will be on the inside of the box, holding the electronics board. 
 
 ## Third Layer : the Raspberry pi compartment
+The [third layer of the box](https://github.com/Alert-Box/3dprintingBox/blob/master/faceBoxLayer3.stl) is meant to hold the raspberry pi. If you decide to go without a raspberry pi, you can skip this layer, and print the corresponding backplate.
 Same as the second layer, the walls will be seen from the outside of the print, but not much else.
 
 ## Back cover 
